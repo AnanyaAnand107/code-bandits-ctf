@@ -45,8 +45,3 @@ Each challenge directory contains:
 
 ---
 
-## 🎯 Progress
-
-**1 / 12 challenges completed**
-
-The remaining challenges will be documented as they are solved.
