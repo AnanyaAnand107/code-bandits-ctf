@@ -8,10 +8,6 @@
 
 ## 📝 Challenge Overview
 
-> Cryptography can be easy, do you know what ROT13 is?
-> 
-> `cvpbPGS{r34q1at_u43q_bd1337_71337133}`
-
 ---
 
 ## 🧠 Solution & Walkthrough
@@ -31,3 +27,10 @@ OR
    - Pasted `cvpbPGS{r34q1at_u43q_bd1337_71337133}` into the **Input** pane.
    - Dragged the **ROT13** operation from the Operations list into the **Recipe** pane.
    - The plaintext flag immediately appeared in the **Output** pane.
+---
+
+## 🚩 Flag
+
+`academy{next_time_I'll_try_2_rounds_of_rot13_5c5f5b36}`
+
+---
