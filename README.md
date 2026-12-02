@@ -15,11 +15,8 @@ Welcome to my writeup repository for **Code Bandits 1.0**. This repository conta
 | **Cryptography**        | [13](./Cryptography/05-13/)                                          | Substitution ciphers, Python `codecs`     | ✅ Solved |
 | **Cryptography**        | [caesar](./Cryptography/06-Caesar/)                                  | Shift cipher brute-force, Python script   | ✅ Solved |
 | **Web Exploitation**    | [GET aHEAD](./Web-Exploitation/07-GET-aHEAD/)                        | HTTP request methods, `curl -I`           | ✅ Solved |
-| **Web Exploitation**    | [Inspect Element](./Web-Exploitation/08-Inspect-Element/)            | DevTools, HTML/CSS asset inspection       | ⬜ Pending |
-| **Web Exploitation**    | [Cookies](./Web-Exploitation/09-Cookies/)                            | Session cookies, Cookie tampering         | ⬜ Pending |
-| **Forensics**           | [Information](./Forensics/10-Information/)                           | EXIF metadata, Base64 decoding            | ⬜ Pending |
-| **Forensics**           | [tunnel vision](./Forensics/11-Tunnel-Vision/)                       | File signatures, Hex editing, BMP headers | ⬜ Pending |
-| **Reverse Engineering** | [Vault-door-training](./Reverse-Engineering/12-Vault-Door-Training/) | Java source code analysis, Decompilation  | ⬜ Pending |
+
+
 
 ---
 
